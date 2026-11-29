@@ -1,0 +1,19 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "whisperx",
+  "display_name": "WhisperX",
+  "upstream": "https://github.com/m-bain/whisperX",
+  "code_license": "BSD-2-Clause",
+  "weight_license": "per-model-card audit required",
+  "bundled": false,
+  "integration": "managed",
+  "capabilities": [
+    "lyrics-alignment",
+    "word-timestamps",
+    "transcription-review"
+  ],
+  "spx_candidates": [
+    "spectral-frontend",
+    "encoder-projection"
+  ]
+}

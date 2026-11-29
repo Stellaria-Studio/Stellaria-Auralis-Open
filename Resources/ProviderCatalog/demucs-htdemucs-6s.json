@@ -1,0 +1,34 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "demucs-htdemucs-6s",
+  "display_name": "Demucs HT 6-track",
+  "upstream": "https://github.com/adefossez/demucs",
+  "code_license": "MIT",
+  "weight_license": "MIT",
+  "bundled": false,
+  "integration": "isolated-provider",
+  "capabilities": [
+    "vocal-separation",
+    "drum-separation",
+    "bass-separation",
+    "guitar-separation",
+    "piano-separation",
+    "other-instrument-separation"
+  ],
+  "outputs": [
+    "vocals",
+    "drums",
+    "bass",
+    "guitar",
+    "piano",
+    "other"
+  ],
+  "spx_candidates": [
+    "stft-istft",
+    "conv1d",
+    "convtranspose1d",
+    "cross-domain-attention",
+    "overlap-add"
+  ],
+  "notes": "The upstream project describes htdemucs_6s as experimental and warns that the piano stem can contain bleed."
+}

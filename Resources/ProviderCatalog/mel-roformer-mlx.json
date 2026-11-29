@@ -1,0 +1,19 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "mel-roformer-kim-vocal-2-mlx",
+  "display_name": "Mel-RoFormer Kim Vocal 2 MLX",
+  "upstream": "https://huggingface.co/mlx-community/mel-roformer-kim-vocal-2-mlx",
+  "code_license": "MIT",
+  "weight_license": "MIT",
+  "bundled": true,
+  "integration": "hybrid",
+  "capabilities": [
+    "vocal-separation",
+    "accompaniment-separation"
+  ],
+  "spx_candidates": [
+    "stft-istft",
+    "band-transformer",
+    "complex-mask"
+  ]
+}

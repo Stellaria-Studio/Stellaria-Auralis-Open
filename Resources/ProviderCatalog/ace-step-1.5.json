@@ -1,0 +1,22 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "ace-step-1.5",
+  "display_name": "ACE-Step 1.5",
+  "upstream": "https://github.com/ace-step/ACE-Step-1.5",
+  "code_license": "MIT",
+  "weight_license": "MIT official model card",
+  "bundled": false,
+  "integration": "hybrid",
+  "capabilities": [
+    "music-generation",
+    "cover",
+    "repaint",
+    "track-generation",
+    "vocal-to-bgm"
+  ],
+  "spx_candidates": [
+    "condition-encoder",
+    "dit-attention-mlp",
+    "vae-codec"
+  ]
+}

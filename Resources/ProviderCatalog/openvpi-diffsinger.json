@@ -1,0 +1,22 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "openvpi-diffsinger",
+  "display_name": "OpenVPI DiffSinger",
+  "upstream": "https://github.com/openvpi/DiffSinger",
+  "code_license": "Apache-2.0",
+  "weight_license": "per-voicebank audit required",
+  "bundled": false,
+  "integration": "hybrid",
+  "capabilities": [
+    "midi-singing",
+    "lyrics-score-alignment",
+    "lead-vocal",
+    "harmony-vocal"
+  ],
+  "spx_candidates": [
+    "linguistic-encoder",
+    "duration-predictor",
+    "diffusion-block",
+    "vocoder"
+  ]
+}

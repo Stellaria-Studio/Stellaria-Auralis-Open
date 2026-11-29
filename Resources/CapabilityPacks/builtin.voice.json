@@ -1,0 +1,17 @@
+{
+  "schema": "com.stellaria.auralis.capability-pack.v1",
+  "id": "com.stellaria.auralis.voice-core",
+  "version": "1.0.0",
+  "minimumHostAbi": 1,
+  "contributions": {
+    "pages": ["realtime", "models", "character"],
+    "actions": ["voice.import", "voice.activate", "voice.create"],
+    "modelKinds": ["auralis-native", "avf-voice", "rvc"]
+  },
+  "runtime": {
+    "abi": "BasicX",
+    "graph": "SPX",
+    "kernels": "StSL",
+    "allowsEmbeddedPython": false
+  }
+}

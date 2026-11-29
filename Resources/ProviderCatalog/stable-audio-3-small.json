@@ -1,0 +1,21 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "stable-audio-3-small",
+  "display_name": "Stable Audio 3 Small",
+  "upstream": "https://github.com/Stability-AI/stable-audio-3",
+  "code_license": "MIT",
+  "weight_license": "Stability AI Community License",
+  "bundled": false,
+  "integration": "optional",
+  "capabilities": [
+    "text-to-audio",
+    "audio-to-audio",
+    "inpainting",
+    "continuation"
+  ],
+  "spx_candidates": [
+    "condition-encoder",
+    "dit",
+    "codec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "spotify-basic-pitch-onnx",
+  "display_name": "Spotify Basic Pitch ONNX",
+  "upstream": "https://github.com/spotify/basic-pitch",
+  "code_license": "Apache-2.0",
+  "weight_license": "Apache-2.0",
+  "bundled": false,
+  "integration": "managed",
+  "capabilities": [
+    "audio-to-midi",
+    "polyphonic-pitch",
+    "pitch-bends"
+  ],
+  "spx_candidates": [
+    "spectral-frontend",
+    "conv-stack",
+    "note-decoder"
+  ]
+}

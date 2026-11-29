@@ -1,0 +1,20 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "openvpi-game",
+  "display_name": "OpenVPI GAME",
+  "upstream": "https://github.com/openvpi/GAME",
+  "code_license": "MIT",
+  "weight_license": "per-release audit required",
+  "bundled": false,
+  "integration": "hybrid",
+  "capabilities": [
+    "singing-to-midi",
+    "note-boundary",
+    "performance-extraction"
+  ],
+  "spx_candidates": [
+    "spectral-frontend",
+    "note-decoder",
+    "dynamic-programming"
+  ]
+}

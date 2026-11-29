@@ -1,0 +1,21 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "seed-vc-44k",
+  "display_name": "Seed-VC 44 kHz SVC",
+  "upstream": "https://github.com/Plachtaa/seed-vc",
+  "code_license": "GPL-3.0",
+  "weight_license": "per-model-card and reference-audio audit required",
+  "bundled": false,
+  "integration": "managed",
+  "capabilities": [
+    "zero-shot-voice-conversion",
+    "singing-voice-conversion",
+    "voice-fine-tuning"
+  ],
+  "spx_candidates": [
+    "semantic-encoder",
+    "f0-conditioning",
+    "diffusion-transformer",
+    "vocoder"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "com.stellaria.auralis.capability-pack.v1",
+  "id": "com.stellaria.auralis.studio-core",
+  "version": "1.0.0",
+  "minimumHostAbi": 1,
+  "contributions": {
+    "pages": ["studio", "timeline", "graph"],
+    "actions": ["job.enqueue", "project.render", "graph.analyze"],
+    "modelKinds": []
+  },
+  "runtime": {
+    "abi": "BasicX",
+    "graph": "SPX",
+    "kernels": "StSL",
+    "allowsEmbeddedPython": false
+  }
+}

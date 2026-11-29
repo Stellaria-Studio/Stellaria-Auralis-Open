@@ -1,0 +1,50 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# CMake, Xcode and Swift build products
+/build*/
+/.build/
+/dist/
+/DerivedData/
+/.swiftpm/
+*.xcuserstate
+xcuserdata/
+CMakeUserPresets.json
+
+# Local packages and release artifacts
+*.app
+*.dmg
+*.pkg
+*.zip
+
+# Model/provider caches and user-owned audio never belong in source control
+/Providers/
+/Models/
+/Caches/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.index
+*.auralis
+*.voicepack
+# Tiny synthetic parser fixtures; these contain no usable model weights.
+!/Tests/Fixtures/rvc-integer-rate.pth
+!/Tests/Fixtures/rvc-string-rate.pth
+!/Tests/Fixtures/rvc-invalid-rate.pth
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+
+# Python and test residue
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+*.tmp

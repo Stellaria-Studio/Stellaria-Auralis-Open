@@ -1,0 +1,21 @@
+{
+  "schema": "stellaria.auralis.provider.v1",
+  "id": "gpt-sovits",
+  "display_name": "GPT-SoVITS",
+  "upstream": "https://github.com/RVC-Boss/GPT-SoVITS",
+  "code_license": "MIT",
+  "weight_license": "per-checkpoint and reference-audio audit required",
+  "bundled": false,
+  "integration": "managed",
+  "capabilities": [
+    "text-to-speech",
+    "zero-shot-voice-reference",
+    "voice-fine-tuning"
+  ],
+  "spx_candidates": [
+    "ssl-encoder",
+    "text-encoder",
+    "semantic-decoder",
+    "vocoder"
+  ]
+}

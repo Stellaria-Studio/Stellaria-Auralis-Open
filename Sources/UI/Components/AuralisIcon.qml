@@ -1,0 +1,2 @@
+import Stellaria.StyleKit
+StellariaIcon {}
